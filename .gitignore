@@ -1,0 +1,116 @@
+# ============================================
+# Underwater Acoustic Classifier - .gitignore
+# ============================================
+
+# ----- MODEL FILES (Large binary files) -----
+# These should be stored in cloud storage/releases, not in git
+*.h5
+*.pkl
+*.joblib
+*.pt
+*.pth
+*.onnx
+*.pb
+*.tflite
+
+# ----- ARCHIVES & DOCKER IMAGES -----
+*.tar
+*.tar.gz
+*.zip
+*.7z
+*.rar
+acoustic-classifier_*.tar
+acoustic-classifier_*.zip
+
+# ----- PERSONAL/SENSITIVE DOCUMENTS -----
+*.docx
+*.doc
+*.pdf
+*.xlsx
+*.xls
+doc.docx
+25_09_25_General_Instructions.docx
+Gmail*.pdf
+
+# ----- PYTHON CACHE -----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.eggs/
+dist/
+build/
+*.egg
+
+# ----- VIRTUAL ENVIRONMENTS -----
+venv/
+env/
+.env
+.venv/
+ENV/
+conda-env/
+
+# ----- IDE / EDITOR -----
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-workspace
+*.sublime-project
+.spyderproject
+.spyproject
+
+# ----- OS GENERATED -----
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ----- JUPYTER NOTEBOOK -----
+.ipynb_checkpoints/
+*.ipynb
+
+# ----- OUTPUT / RESULTS -----
+submission_results.json
+*_results.json
+output/
+results/
+
+# ----- LOGS -----
+*.log
+logs/
+
+# ----- TEMPORARY FILES -----
+*.tmp
+*.temp
+*.bak
+*.cache
+
+# ----- DATA DIRECTORIES -----
+# Don't commit datasets - they should be downloaded separately
+data/
+dataset/
+datasets/
+raw_data/
+test_audio/
+audio_samples/
+
+# ----- TENSORFLOW/KERAS -----
+*.ckpt
+*.ckpt.*
+checkpoint
+events.out.tfevents.*
+
+# ----- SHA256 CHECKSUMS (optional - you may want to keep these) -----
+# Uncomment if you don't want to track checksums
+# *_SHA256.txt
+
+# ----- SAMPLE FILES -----
+# Keep the sample submission format for reference
+# 20251103_sample_submission_format.json

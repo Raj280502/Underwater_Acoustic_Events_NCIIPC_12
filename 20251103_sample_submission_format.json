@@ -1,0 +1,379 @@
+{
+    "info": {
+        "description": "Grand Challenge UDA",
+        "version": "1.0",
+        "year": 2025
+    },
+    "audios": [
+        {
+            "id": 1,
+            "file_name": "S2_Test_001.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 380.0
+        },
+        {
+            "id": 2,
+            "file_name": "S2_Test_002.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 240.0
+        },
+        {
+            "id": 3,
+            "file_name": "S2_Test_003.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 200.0
+        },
+        {
+            "id": 4,
+            "file_name": "S2_Test_004.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 400.0
+        },
+        {
+            "id": 5,
+            "file_name": "S2_Test_005.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 500.0
+        },
+        {
+            "id": 6,
+            "file_name": "S2_Test_006.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 180.0
+        },
+        {
+            "id": 7,
+            "file_name": "S2_Test_007.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 360.0
+        },
+        {
+            "id": 8,
+            "file_name": "S2_Test_008.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 360.0
+        },
+        {
+            "id": 9,
+            "file_name": "S2_Test_009.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 500.0
+        },
+        {
+            "id": 10,
+            "file_name": "S2_Test_010.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 200.0
+        },
+        {
+            "id": 11,
+            "file_name": "S2_Test_011.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 240.0
+        },
+        {
+            "id": 12,
+            "file_name": "S2_Test_012.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 360.0
+        },
+        {
+            "id": 13,
+            "file_name": "S2_Test_013.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 180.0
+        },
+        {
+            "id": 14,
+            "file_name": "S2_Test_014.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 90.0
+        },
+        {
+            "id": 15,
+            "file_name": "S2_Test_015.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 300.0
+        },
+        {
+            "id": 16,
+            "file_name": "S2_Test_016.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 240.0
+        },
+        {
+            "id": 17,
+            "file_name": "S2_Test_017.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 260.0
+        },
+        {
+            "id": 18,
+            "file_name": "S2_Test_018.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 300.0
+        },
+        {
+            "id": 19,
+            "file_name": "S2_Test_019.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 320.0
+        },
+        {
+            "id": 20,
+            "file_name": "S2_Test_020.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 180.0
+        },
+        {
+            "id": 21,
+            "file_name": "S2_Test_021.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 200.0
+        },
+        {
+            "id": 22,
+            "file_name": "S2_Test_022.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 300.0
+        },
+        {
+            "id": 23,
+            "file_name": "S2_Test_023.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 360.0
+        },
+        {
+            "id": 24,
+            "file_name": "S2_Test_024.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 400.0
+        },
+        {
+            "id": 25,
+            "file_name": "S2_Test_025.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 100.0
+        },
+        {
+            "id": 26,
+            "file_name": "S2_Test_026.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 450.0
+        },
+        {
+            "id": 27,
+            "file_name": "S2_Test_027.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 420.0
+        },
+        {
+            "id": 28,
+            "file_name": "S2_Test_028.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 300.0
+        },
+        {
+            "id": 29,
+            "file_name": "S2_Test_029.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 500.0
+        },
+        {
+            "id": 30,
+            "file_name": "S2_Test_030.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 600.0
+        },
+        {
+            "id": 31,
+            "file_name": "S2_Test_031.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 240.0
+        },
+        {
+            "id": 32,
+            "file_name": "S2_Test_032.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 300.0
+        },
+        {
+            "id": 33,
+            "file_name": "S2_Test_033.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 100.0
+        },
+        {
+            "id": 34,
+            "file_name": "S2_Test_034.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 100.0
+        },
+        {
+            "id": 35,
+            "file_name": "S2_Test_035.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 1280.0
+        },
+        {
+            "id": 36,
+            "file_name": "S2_Test_036.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 200.0
+        },
+        {
+            "id": 37,
+            "file_name": "S2_Test_037.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 180.0
+        },
+        {
+            "id": 38,
+            "file_name": "S2_Test_038.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 120.0
+        },
+        {
+            "id": 39,
+            "file_name": "S2_Test_039.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 180.0
+        },
+        {
+            "id": 40,
+            "file_name": "S2_Test_040.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 180.0
+        },
+        {
+            "id": 41,
+            "file_name": "S2_Test_041.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 150.0
+        },
+        {
+            "id": 42,
+            "file_name": "S2_Test_042.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 400.0
+        },
+        {
+            "id": 43,
+            "file_name": "S2_Test_043.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 60.0
+        },
+        {
+            "id": 44,
+            "file_name": "S2_Test_044.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 120.0
+        },
+        {
+            "id": 45,
+            "file_name": "S2_Test_045.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 150.0
+        },
+        {
+            "id": 46,
+            "file_name": "S2_Test_046.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 480.0
+        },
+        {
+            "id": 47,
+            "file_name": "S2_Test_047.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 240.0
+        },
+        {
+            "id": 48,
+            "file_name": "S2_Test_048.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 200.0
+        },
+        {
+            "id": 49,
+            "file_name": "S2_Test_049.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 300.0
+        },
+        {
+            "id": 50,
+            "file_name": "S2_Test_050.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 220.0
+        },
+        {
+            "id": 51,
+            "file_name": "S2_Test_051.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 420.0
+        },
+        {
+            "id": 52,
+            "file_name": "S2_Test_052.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 120.0
+        },
+        {
+            "id": 53,
+            "file_name": "S2_Test_053.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 300.0
+        },
+        {
+            "id": 54,
+            "file_name": "S2_Test_054.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 360.0
+        },
+        {
+            "id": 55,
+            "file_name": "S2_Test_055.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 400.0
+        },
+        {
+            "id": 56,
+            "file_name": "S2_Test_056.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 350.0
+        },
+        {
+            "id": 57,
+            "file_name": "S2_Test_057.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 300.0
+        },
+        {
+            "id": 58,
+            "file_name": "S2_Test_058.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 450.0
+        },
+        {
+            "id": 59,
+            "file_name": "S2_Test_059.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 540.0
+        },
+        {
+            "id": 60,
+            "file_name": "S2_Test_060.wav",
+            "file_path": "to be mentioned by the participants",
+            "duration": 140.0
+        }
+    ],
+    "categories": [
+        {"id": 1, "name": "vessel"},
+        {"id": 2, "name": "marine_animal"},
+        {"id": 3, "name": "natural_sound"},
+        {"id": 4, "name": "other_anthropogenic"}
+    ],
+    "annotations": [
+        {"id": 1, "audio_id": 1, "category_id": 1, "start_time": 10.0, "end_time": 100.0, "duration": 90.0, "score": 0.884},
+        {"id": 2, "audio_id": 1, "category_id": 2, "start_time": 120.0, "end_time": 180.0, "duration": 60.0, "score": 0.752}
+]
+}

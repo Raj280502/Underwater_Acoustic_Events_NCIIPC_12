@@ -1,0 +1,12 @@
+{
+    "target_classes": [
+        "Natural Sounds",
+        "Anthropogenic",
+        "Vessels",
+        "Marine Animals"
+    ],
+    "sample_rate": 16000,
+    "segment_duration": 5.0,
+    "n_mels": 128,
+    "hop_length": 512
+}
